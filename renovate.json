@@ -1,0 +1,13 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "lockFileMaintenance": {
+    "enabled": true,
+    "schedule": ["at any time"]
+  },
+  "postUpgradeTasks": {
+    "commands": ["bash scripts/mark-lockfiles.sh"],
+    "fileFilters": ["**/packages.lock.json"],
+    "executionMode": "branch"
+  }
+}

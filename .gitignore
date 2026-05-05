@@ -1,0 +1,5 @@
+[Bb]uild/
+[Oo]bj/
+*.user
+*.suo
+.vs/

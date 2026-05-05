@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LibraryA/LibraryA.csproj" />
+    <Project Path="src/LibraryB/LibraryB.csproj" />
+  </Folder>
+</Solution>
